@@ -1,0 +1,21 @@
+.contact{
+  background-image: url("C:\Users\devik\OneDrive\Desktop\project\portfolio\public\Screenshot 2025-08-22 101421.png");
+  background-size: cover;          /* Makes it cover full screen */
+  background-position: center;     /* Keeps it centered */
+  background-attachment: fixed;    /* Stays fixed while scrolling */
+  background-repeat: no-repeat;    /* No repeat */
+  height:88vh;
+  width: 100vw;
+  padding: 70px;
+  text-align: center;
+  color: rgb(184, 209, 216);
+  animation: fadeIn 1s ease-in-out;
+}
+#wid{
+    width: 500px;
+    margin-top: 10px;
+}
+#left{
+    margin-top: 10px;
+    margin-right: 445px;
+}
